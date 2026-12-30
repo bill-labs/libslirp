@@ -1,0 +1,12 @@
+*.[aod]
+*.gcda
+*.gcno
+*.gcov
+*.lib
+*.obj
+/build/
+/.cache/
+/TAGS
+/cscope*
+/src/libslirp-version.h
+/tags
